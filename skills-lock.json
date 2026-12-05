@@ -1,0 +1,25 @@
+{
+  "skills": {
+    "godsamongus-find-skills": {
+      "commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+      "computedHash": "435306a9fd7f686f51111620fd443ee5aeba0b1bf4cdf6a067a8fc9d9af05c9a",
+      "installMode": "copy",
+      "ref": "v1.10.1",
+      "skillName": "find-skills",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "godsamongus-ponytail": {
+      "commit": "7801d061243d7b753bad0e0b3c057cd250b11755",
+      "computedHash": "a94c1e34cde65399c91e57ec110e303e93ca3a6e65f099a08497b102a28f8679",
+      "installMode": "copy",
+      "ref": "v5.3.3",
+      "skillName": "ponytail",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
