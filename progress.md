@@ -24,3 +24,9 @@ Se instalaron las revisiones fijadas de find-skills y Ponytail para el proyecto.
 - F1.3 | PRUEBA | PASS | El validador real y la comparación independiente de rutas encontraron siete fases, 25 IDs asignados y ningún ID sin ruta. El README incluye sintaxis de siguiente paso, bloqueos y resultados.
 - F1.3 | JUEZ | APROBADO | Reality Checker comprobó la segunda revisión del README y la matriz. Los 25 IDs coinciden con el plan, los jueces y ejecutores son distintos y la reanudación local devolvió 0.
 - F1.4 | JUEZ | APROBADO | Reality Checker verificó la revisión v0.2 386F0F30BD79683BEB014432B487E228731902DD9883CE25105CFA2FB1E23638. La ampliación opcional alinea F3.2 con el plan y tiene pruebas de coste, confirmación doble, guardado en obra y victoria sin ampliación.
+
+## Sesión 2026-12-06
+
+- F1.6 | PRUEBA | PASS | El clon limpio de 3a69973 restauró las dos skills con skills install --frozen-lockfile. Las copias de Claude Code y Codex coincidieron, el validador recuperó Phase 1 y F1.6, y git status quedó limpio.
+- F1.6 | PRUEBA | PASS | GitHub anuncia 3a69973f9d5f84914eb61dceab6a37e4a0e86235 en refs/heads/chore/f1-fundacion. La rama local lleva su seguimiento.
+- F1.6 | PRUEBA | NOT_RUN | La revisión automática pidió confirmar qué datos del clon pueden usar las sesiones autenticadas de Claude Code y Codex. Pendiente confirmar el alcance de la prueba con los modelos.

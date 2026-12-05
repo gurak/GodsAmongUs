@@ -6,7 +6,7 @@ Crear un juego de estrategia y simulación en 3D para un jugador en el que una m
 
 ## Next Step
 
-F1.6 - Validar la restauración y la reanudación en un clon limpio y publicar la base en GitHub.
+F1.6 - Resolver la autorización de la prueba de reanudación en Claude Code y Codex y registrar su veredicto.
 
 ## Current Phase
 
@@ -14,7 +14,7 @@ Phase 1
 
 ## Bloqueos activos
 
-Ninguno.
+- F1.6 - Pendiente confirmar si la prueba puede enviar a ambos clientes las instrucciones, la fase activa, el siguiente paso y los alias de las skills.
 
 ## Phases
 
@@ -95,3 +95,4 @@ Las decisiones ratificadas, sus motivos y las cuestiones pendientes se mantienen
 |---|---|
 | La consulta inicial a GitHub encontró la red restringida del entorno. | El clon del remoto indicado se completó con acceso de red autorizado. |
 | El ejecutor de PowerShell dejó de iniciar bajo el entorno restringido después de instalar las skills. | Las verificaciones y operaciones necesarias continuaron con autorizaciones acotadas al repositorio, a la red o a las pruebas temporales. |
+| La revisión automática rechazó publicar directamente en main con el permiso para una rama de trabajo. | La base se publicó en la rama autorizada chore/f1-fundacion y se comprobó su hash. |

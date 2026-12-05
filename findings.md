@@ -17,6 +17,7 @@
 ## Trabajo asistido y continuidad
 
 - Claude Code y Codex usan el mismo estado y las mismas asignaciones. Los perfiles de Agency Agents son específicos del repositorio. La selección de skills se registra con una versión y su motivo.
+- La base de GitHub se publicó en `chore/f1-fundacion`, el alcance autorizado para la rama de trabajo. El remoto estaba vacío y GitHub anuncia esa primera rama como su HEAD.
 - El consumo acordado es equilibrado. El coordinador asigna contexto, modelo y esfuerzo según la tarea. Cada subfase obtiene un veredicto independiente y conserva las pruebas que lo sustentan.
 - Los manuales, perfiles y resultados externos son referencias de trabajo. Las reglas autorizadas del proyecto y los criterios comprobables están en los documentos del repositorio.
 - Las búsquedas iniciales `unity testing` y `unity urp` funcionaron con find-skills. F2.3 puede revisar `nice-wolf-studio/unity-claude-skills@unity-testing` frente a la documentación de Unity Test Framework. F2.4 usará la documentación de URP como punto de partida y elegirá una skill específica si la muestra la necesita. [Candidato de pruebas](https://www.skills.sh/nice-wolf-studio/unity-claude-skills/unity-testing) · [Documentación de URP](https://docs.unity.com/en-us/engine/6000.3/manual/urp/urp-introduction)
